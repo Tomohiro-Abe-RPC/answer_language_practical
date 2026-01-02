@@ -1,0 +1,46 @@
+<!DOCTYPE html> <!-- この文書がHTML5で書かれていることを宣言する -->
+
+<html lang="ja"> <!-- HTML文書の開始。「lang='ja'」は日本語ページであることを示す -->
+
+<head> <!-- ページ全体の設定や外部リソースの読み込みを行う部分 -->
+  <title>株式会社アールピーシー</title> <!-- ブラウザのタブに表示されるタイトル -->
+  <meta charset="UTF-8" /> <!-- 文字コードをUTF-8に指定（日本語などを正しく表示するため） -->
+  <!--
+    スマホ・タブレットなどの画面幅に合わせてページを正しく縮尺表示するための設定。
+    width=device-width  … デバイスの実際の画面幅をそのまま使う（拡大しない）
+    initial-scale=1.0 … 表示開始時の拡大率を 1（100%）にする
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="1-responsive.css" /> <!-- 外部CSSファイル「1-responsive.css」を読み込む -->
+</head>
+
+<body> <!-- 実際にブラウザに表示される内容（本文部分） -->
+  <div class="layout"> <!-- ページ全体を構成するグリッドレイアウトの親コンテナ -->
+
+    <header class="site-header"> <!-- ページ上部に表示されるヘッダー領域 -->
+      ヘッダー <!-- 表示テキスト（実際に画面上に「ヘッダー」と表示される） -->
+    </header>
+
+    <aside class="sidebar"> <!-- サイドメニュー（ナビゲーション）部分 -->
+      <div class="sidebar__head">ジャンプ先</div> <!-- サイドバーの見出し（小タイトル） -->
+      <nav class="sidebar__nav"> <!-- ナビゲーションメニューを包むタグ -->
+        <ul class="menu"> <!-- リスト形式でメニューを作成 -->
+          <li><a href="#menu1">メニュー１</a></li> <!-- メニュー1：ページ内リンク（#menu1の位置に移動） -->
+          <li><a href="#menu2">メニュー２</a></li> <!-- メニュー2：ページ内リンク -->
+          <li><a href="#menu3">メニュー３</a></li> <!-- メニュー3：ページ内リンク -->
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main"> <!-- ページの中心となるメインコンテンツ領域 -->
+      メイン <!-- 表示テキスト：画面上に「メイン」と表示 -->
+    </main>
+
+    <footer class="site-footer"> <!-- ページ下部に表示されるフッター部分 -->
+      フッター <!-- 表示テキスト：画面上に「フッター」と表示 -->
+    </footer>
+
+  </div> <!-- レイアウト全体（.layoutコンテナ）の終了 -->
+</body> <!-- ページ本文の終了 -->
+
+</html> <!-- HTML文書の終了 -->

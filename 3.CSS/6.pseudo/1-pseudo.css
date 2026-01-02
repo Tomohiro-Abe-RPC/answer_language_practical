@@ -1,0 +1,21 @@
+p::before {
+  content: "★"; /* <p>要素の前に「★」を自動で追加する（テキストの直前に表示） */
+}
+
+p::after {
+  content: "☆"; /* <p>要素の後に「☆」を自動で追加する（テキストの直後に表示） */
+}
+
+.title {
+  display: flex; /* インライン要素でも幅・高さを指定できるようにブロック化（横並び可能） */
+  gap: 8px;
+  align-items: center;
+}
+
+.title::before,
+.title::after {
+  width: 8px;
+  height: 34px;
+  content: ""; /* 疑似要素を生成（中身は空） */
+  background: #f28b82; /* 背景色をやさしい赤（ピンク系）に設定。縦の帯を表現 */
+}

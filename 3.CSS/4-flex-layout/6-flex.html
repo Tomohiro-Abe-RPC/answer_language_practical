@@ -1,0 +1,56 @@
+<!DOCTYPE html> <!-- この文書がHTML5で書かれていることを宣言する -->
+
+<html lang="ja"> <!-- HTML文書の開始。「lang='ja'」は日本語の文書であることを指定 -->
+
+<head> <!-- ページ全体の設定や外部ファイルの読み込みを行う部分 -->
+  <title>株式会社アールピーシー</title> <!-- ブラウザのタブに表示されるページタイトル -->
+  <meta charset="UTF-8" /> <!-- 文字コードをUTF-8に指定（日本語などを正しく表示するため） -->
+  <link rel="stylesheet" href="6-flex.css" /> <!-- 外部CSSファイル「6-flex.css」を読み込む -->
+</head>
+
+<body> <!-- 実際にブラウザに表示される本文部分 -->
+  <div class="layout"> <!-- ページ全体のレイアウトをまとめるコンテナ（親要素） -->
+
+    <header class="site-header"> <!-- ページ上部のヘッダー領域 -->
+      ヘッダー <!-- 表示テキスト：ヘッダー -->
+    </header>
+
+    <aside class="sidebar"> <!-- サイドバー（ナビゲーションやメニューなどを配置する領域） -->
+      サイドメニュー <!-- 表示テキスト：サイドメニュー -->
+    </aside>
+
+    <main class="main" id="main"> <!-- ページのメインコンテンツを表示する領域。id="main"はリンクなどに利用可能 -->
+      <div class="box-demo"> <!-- カード表示などのデモ全体を囲むラッパー要素 -->
+
+        <article class="box"> <!-- 1つのコンテンツブロック（記事やカード）を表す要素 -->
+          <h3 class="ribbon">カード1枚目</h3> <!-- 小見出し（カードタイトル）。「ribbon」は装飾クラス -->
+          <p>margin / border / padding / shadow / radius / background / typography</p> <!-- カード内の説明文 -->
+          <img src="https://placehold.jp/350x150.png" width="350"> <!-- ダミー画像（幅350px）を表示 -->
+          <div class="cluster"> <!-- ボタン群を横並びなどで配置するためのグループ要素 -->
+            <button class="btn">色のあるボタン</button> <!-- 通常のボタン -->
+            <button class="btn btn--ghost">色のないボタン</button> <!-- 枠線だけのボタン（ゴーストボタン） -->
+            <button class="btn" disabled>無効ボタン</button> <!-- 押せない（無効化された）ボタン -->
+          </div> <!-- cluster終了 -->
+        </article> <!-- box終了 -->
+        <article class="box"> <!-- 1つのコンテンツブロック（記事やカード）を表す要素 -->
+          <h3 class="ribbon">カード2枚目</h3> <!-- 小見出し（カードタイトル）。「ribbon」は装飾クラス -->
+          <p>margin / border / padding / shadow / radius / background / typography</p> <!-- カード内の説明文 -->
+          <img src="https://placehold.jp/350x150.png" width="350"> <!-- ダミー画像（幅350px）を表示 -->
+          <div class="cluster"> <!-- ボタン群を横並びなどで配置するためのグループ要素 -->
+            <button class="btn">色のあるボタン</button> <!-- 通常のボタン -->
+            <button class="btn btn--ghost">色のないボタン</button> <!-- 枠線だけのボタン（ゴーストボタン） -->
+            <button class="btn" disabled>無効ボタン</button> <!-- 押せない（無効化された）ボタン -->
+          </div> <!-- cluster終了 -->
+        </article> <!-- box終了 -->
+
+      </div> <!-- box-demo終了 -->
+    </main> <!-- メインコンテンツ領域の終了 -->
+
+    <footer class="site-footer"> <!-- ページ下部のフッター領域 -->
+      フッター <!-- 表示テキスト：フッター -->
+    </footer>
+
+  </div> <!-- layout（ページ全体レイアウト）終了 -->
+</body> <!-- ページ本文の終了 -->
+
+</html> <!-- HTML文書の終了 -->

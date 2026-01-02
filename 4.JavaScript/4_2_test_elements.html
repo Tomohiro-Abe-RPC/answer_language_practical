@@ -1,0 +1,48 @@
+<html>
+
+<head>
+  <title>テストの要素</title>
+</head>
+
+<body>
+  <div class="element_class_1" id="element_id_1">1つ目の要素</div>
+  <div class="element_class_1" id="element_id_2">2つ目の要素</div>
+  <div class="element_class_1" id="element_id_3">3つ目の要素</div>
+  <div class="element_class_2" id="element_id_4">4つ目の要素</div>
+  <div class="element_class_2" id="element_id_5">5つ目の要素</div>
+  <div class="element_class_2" id="element_id_6">6つ目の要素</div>
+
+  <button name="button_1" value="1" onclick="displayButtonValue(this)">ボタン</button>
+  <div id="result_display"></div>
+
+  <hr>
+
+  <div class="text_input_container">
+    <input type="text" id="text_form_1" name="text_form_1" />
+    <input type="text" id="text_form_2" name="text_form_2" />
+  </div>
+  <div class="radio_input_container">
+    <input type="radio" id="radio_form_a" name="radio_form_a" value="a" />
+    <label for="radio_form_a">A</label>
+    <input type="radio" id="radio_form_b" name="radio_form_b" value="b" />
+    <label for="radio_form_b">B</label>
+  </div>
+  <button name="button_2" onclick="getFormValues">フォームボタン</button>
+
+  <script>
+    // alert('test');
+    // console.log(document.getElementById('element_id_1').textContent)
+    document.getElementById('element_id_1').textContent = '100つ目の要素'
+
+    function displayButtonValue(button){
+      // alert('test');
+      debugger;
+      let buttonValue = button.value
+      let additionalElement = document.createElement("div")
+      additionalElement.textContent = buttonValue
+      button.parentNode.append(additionalElement)
+    }
+  </script>
+</body>
+
+</html>

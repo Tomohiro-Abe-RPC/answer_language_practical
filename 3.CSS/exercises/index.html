@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RPCホーム</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="layout">
+    <header class="site-header">
+      <a class="brand" href="#"><span class="logo">R</span><span>RPCホーム</span></a>
+    </header>
+
+    <aside class="sidebar">
+      <div class="sidebar__head" tabindex="0">ジャンプ先</div>
+      <nav class="sidebar__nav" aria-label="サイド">
+        <ul class="menu">
+          <li><a href="#style"><span>カード</span></a></li>
+          <li><a href="#form"><span>フォーム</span></a></li>
+          <li><a href="#tags"><span>FlexBox</span></a></li>
+          <li><a href="#cards"><span>レスポンシブ</span></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main" id="main">
+      <section id="style" class="section">
+        <h1>デザイン</h1>
+        <div class="box-demo">
+          <article class="box">
+            <h3 class="ribbon">カード</h3>
+            <p>margin / border / padding / shadow / radius / background / typography</p>
+            <div class="cluster">
+              <button class="btn">色のあるボタン</button>
+              <button class="btn btn--ghost">色のないボタン</button>
+              <button class="btn" disabled>無効ボタン</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="form" class="section">
+        <h1>フォーム</h1>
+        <form>
+          <!-- 名前 -->
+          <div class="field">
+            <span class="field__label">名前</span>
+            <input name="name" class="field__input" placeholder="フォーカスで枠を強調" />
+          </div>
+
+          <!-- 性別（ラジオ） -->
+          <div class="field">
+            <span class="field__label">性別（テキスト部分も選択可、チェックした項目は背景色を変化）</span>
+            <label><input type="radio" name="gender" value="male" />男性</label>
+            <label><input type="radio" name="gender" value="female" />女性</label>
+            <label><input type="radio" name="gender" value="other" />その他</label>
+          </div>
+
+          <!-- セレクト -->
+          <div class="field">
+            <span class="field__label">都道府県（フォーカスで枠を強調）</span>
+            <select name="prefecture" class="field__input">
+              <option value="">選択してください</option>
+              <option value="tokyo">東京都</option>
+              <option value="kanagawa">神奈川県</option>
+              <option value="chiba">千葉県</option>
+              <option value="saitama">埼玉県</option>
+            </select>
+          </div>
+
+          <!-- 追加のチェックボックス（興味分野） -->
+          <div class="field">
+            <span class="field__label">完了課題（テキスト部分も選択可、チェックした項目は背景色を変化）</span>
+            <label><input type="checkbox" name="interest" value="css" />HTML</label>
+            <label><input type="checkbox" name="interest" value="css" />CSS</label>
+            <label><input type="checkbox" name="interest" value="javascript" />JavaScript</label>
+          </div>
+
+          <!-- テキストエリア -->
+          <div class="field">
+            <span class="field__label">自己紹介</span>
+            <textarea name="bio" class="field__input field__textarea" placeholder="フォーカスで枠を強調"></textarea>
+          </div>
+        </form>
+      </section>
+
+      <section id="tags" class="section">
+        <h2>FlexBox</h2>
+        <ul class="tags" aria-label="タグ">
+          <li><a aria-current="page">#css</a></li>
+          <li><a>#html</a></li>
+          <li><a>#javascript</a></li>
+          <li><a>#Flexbox</a></li>
+          <li><a>#Grid</a></li>
+          <li><a>#MediaQueries</a></li>
+          <li><a>#ContainerQueries</a></li>
+        </ul>
+      </section>
+
+      <section id="cards" class="section">
+        <h2>カードレイアウトでレスポンシブ</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Card A</h3>
+            <p>space-betweenで等間隔</p>
+          </article>
+          <article class="card">
+            <h3>Card B</h3>
+            <p>720pxで並び変化</p>
+          </article>
+          <article class="card">
+            <h3>Card C</h3>
+            <p>フォーカスで枠を強調</p>
+          </article>
+          <article class="card">
+            <h3>Card D</h3>
+            <p>影と角丸でおしゃれに</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small class="muted">© RPC</small>
+      <a class="link" href="#main">ページ上部へ</a>
+    </footer>
+  </div>
+</body>
+
+</html>
