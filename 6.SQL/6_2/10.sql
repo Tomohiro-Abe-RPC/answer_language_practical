@@ -6,5 +6,5 @@ sql_education=# select order_id from order_item left join item on item.item_id =
  order_id
 ----------
         2
-        6
+        5
 (2 行)
